@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trucker & Sons — Reliable Freight Solutions</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+    * { font-family: 'Inter', sans-serif; }
+    html { scroll-behavior: smooth; }
+    .hero-bg {
+      background-image:
+        linear-gradient(to bottom, rgba(10,14,20,0.7) 0%, rgba(10,14,20,0.85) 60%, rgba(10,14,20,1) 100%),
+        url('https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+    .card-hover { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+    .card-hover:hover { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(0,0,0,0.3); }
+    .nav-link { position:relative; }
+    .nav-link::after { content:''; position:absolute; bottom:-2px; left:0; width:0; height:2px; background:#f97316; transition:width 0.2s; }
+    .nav-link:hover::after { width:100%; }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-200 antialiased">
+
+<!-- ── NAVBAR ─────────────────────────────── -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-slate-950/90 backdrop-blur-md border-b border-white/5">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <span class="text-2xl">🚛</span>
+      <div>
+        <div class="text-lg font-black text-white leading-none">TRUCKER <span class="text-orange-500">&</span> SONS</div>
+        <div class="text-xs text-slate-500 leading-none tracking-widest uppercase">Freight Solutions</div>
+      </div>
+    </div>
+    <div class="hidden md:flex items-center gap-8">
+      <a href="#services" class="nav-link text-sm font-semibold text-slate-300 hover:text-white transition-colors">Services</a>
+      <a href="#why"      class="nav-link text-sm font-semibold text-slate-300 hover:text-white transition-colors">Why Us</a>
+      <a href="#fleet"    class="nav-link text-sm font-semibold text-slate-300 hover:text-white transition-colors">Fleet</a>
+      <a href="#coverage" class="nav-link text-sm font-semibold text-slate-300 hover:text-white transition-colors">Coverage</a>
+      <a href="#contact"  class="nav-link text-sm font-semibold text-slate-300 hover:text-white transition-colors">Contact</a>
+    </div>
+    <a href="#contact" class="px-5 py-2.5 bg-orange-500 hover:bg-orange-600 rounded-xl font-bold text-sm text-white transition-all active:scale-95 shadow-lg shadow-orange-500/20">
+      Get a Quote
+    </a>
+  </div>
+</nav>
+
+<!-- ── HERO ───────────────────────────────── -->
+<section class="hero-bg min-h-screen flex items-center pt-20">
+  <div class="max-w-6xl mx-auto px-6 py-24 space-y-8">
+    <div class="inline-flex items-center gap-2 px-4 py-2 bg-orange-500/10 border border-orange-500/30 rounded-full text-orange-400 text-xs font-bold uppercase tracking-wider">
+      <span class="w-2 h-2 bg-orange-400 rounded-full animate-pulse"></span>
+      Trusted since 1987 · Family owned
+    </div>
+    <div class="max-w-3xl space-y-6">
+      <h1 class="text-5xl md:text-7xl font-black text-white leading-none tracking-tight">
+        We Move<br>
+        <span class="text-orange-500">What Matters.</span>
+      </h1>
+      <p class="text-xl text-slate-400 leading-relaxed max-w-xl">
+        Three generations of freight expertise. From local deliveries to cross-country hauls — on time, every time, no excuses.
+      </p>
+    </div>
+    <div class="flex flex-wrap gap-4">
+      <a href="#contact"  class="px-8 py-4 bg-orange-500 hover:bg-orange-600 rounded-2xl font-black text-lg text-white transition-all active:scale-95 shadow-2xl shadow-orange-500/30">
+        Get a Free Quote
+      </a>
+      <a href="#services" class="px-8 py-4 bg-white/10 hover:bg-white/15 border border-white/20 rounded-2xl font-bold text-lg text-white transition-all">
+        Our Services →
+      </a>
+    </div>
+
+    <!-- Hero stats -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 pt-8 max-w-3xl">
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-4 text-center">
+        <div class="text-3xl font-black text-orange-400">37+</div>
+        <div class="text-xs text-slate-500 mt-1 uppercase tracking-wider">Years in Business</div>
+      </div>
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-4 text-center">
+        <div class="text-3xl font-black text-orange-400">2.4M</div>
+        <div class="text-xs text-slate-500 mt-1 uppercase tracking-wider">Miles Driven</div>
+      </div>
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-4 text-center">
+        <div class="text-3xl font-black text-orange-400">98.7%</div>
+        <div class="text-xs text-slate-500 mt-1 uppercase tracking-wider">On-Time Rate</div>
+      </div>
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-4 text-center">
+        <div class="text-3xl font-black text-orange-400">840+</div>
+        <div class="text-xs text-slate-500 mt-1 uppercase tracking-wider">Clients Served</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SERVICES ───────────────────────────── -->
+<section id="services" class="py-24 bg-slate-950">
+  <div class="max-w-6xl mx-auto px-6 space-y-14">
+    <div class="text-center space-y-3">
+      <div class="text-orange-500 text-sm font-bold uppercase tracking-widest">What We Do</div>
+      <h2 class="text-4xl md:text-5xl font-black text-white">Full-Service Freight.</h2>
+      <p class="text-slate-400 max-w-xl mx-auto">Whether you're shipping a pallet or a full truckload across state lines — we have the capacity, equipment and experience to get it there.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+
+      <div class="card-hover bg-slate-900 border border-white/10 rounded-3xl p-7 space-y-4">
+        <div class="w-14 h-14 bg-orange-500/10 rounded-2xl flex items-center justify-center text-3xl">🚛</div>
+        <h3 class="text-xl font-black text-white">Full Truckload (FTL)</h3>
+        <p class="text-slate-400 text-sm leading-relaxed">You need the whole truck — you get the whole truck. Direct point-to-point delivery with no stops, no mixing, maximum speed.</p>
+        <ul class="space-y-2">
+          <li class="flex items-center gap-2 text-sm text-slate-300"><span class="text-orange-500">✓</span> Up to 48,000 lbs capacity</li>
+          <li class="flex items-center gap-2 text-sm text-slate-300"><span class="text-orange-500">✓</span> 48-state coverage</li>
+          <li class="flex items-center gap-2 text-sm text-slate-300"><span class="text-orange-500">✓</span> Dedicated driver assigned</li>
+        </ul>
+      </div>
+
+      <div class="card-hover bg-slate-900 border border-white/10 rounded-3xl p-7 space-y-4">
+        <div class="w-14 h-14 bg-orange-500/10 rounded-2xl flex items-center justify-center text-3xl">📦</div>
+        <h3 class="text-xl font-black text-white">Less Than Load (LTL)</h3>
+        <p class="text-slate-400 text-sm leading-relaxed">Only pay for what you ship. We consolidate smaller shipments so you get professional freight hauling without the full-truck price tag.</p>
+        <ul class="space-y-2">
+          <li class="flex items-center gap-2 text-sm text-slate-300"><span class="text-orange-500">✓</span> 150 lbs to 15,000 lbs</li>
+          <li class="flex items-center gap-2 text-sm text-slate-300"><span class="text-orange-500">✓</span> Daily consolidation runs</li>
+          <li class="flex items-center gap-2 text-sm text-slate-300"><span class="text-orange-500">✓</span> Live shipment tracking</li>
+        </ul>
+      </div>
+
+      <div class="card-hover bg-slate-900 border border-white/10 rounded-3xl p-7 space-y-4">
+        <div class="w-14 h-14 bg-orange-500/10 rounded-2xl flex items-center justify-center text-3xl">❄️</div>
+        <h3 class="text-xl font-black text-white">Refrigerated Freight</h3>
+        <p class="text-slate-400 text-sm leading-relaxed">Temperature-controlled hauling for perishables, pharmaceuticals and anything that can't afford to warm up. Monitored 24/7.</p>
+        <ul class="space-y-2">
+          <li class="flex items-center gap-2 text-sm text-slate-300"><span class="text-orange-500">✓</span> -20°F to +65°F range</li>
+          <li class="flex items-center gap-2 text-sm text-slate-300"><span class="text-orange-500">✓</span> Continuous temp logging</li>
+          <li class="flex items-center gap-2 text-sm text-slate-300"><span class="text-orange-500">✓</span> FDA compliant</li>
+        </ul>
+      </div>
+
+      <div class="card-hover bg-slate-900 border border-white/10 rounded-3xl p-7 space-y-4">
+        <div class="w-14 h-14 bg-orange-500/10 rounded-2xl flex items-center justify-center text-3xl">⚡</div>
+        <h3 class="text-xl font-black text-white">Expedited Freight</h3>
+        <p class="text-slate-400 text-sm leading-relaxed">When time is the only variable that matters. Team drivers, no rest stops, straight through. Same-day and next-day options available.</p>
+        <ul class="space-y-2">
+          <li class="flex items-center gap-2 text-sm text-slate-300"><span class="text-orange-500">✓</span> Team driving available</li>
+          <li class="flex items-center gap-2 text-sm text-slate-300"><span class="text-orange-500">✓</span> 24hr dispatch support</li>
+          <li class="flex items-center gap-2 text-sm text-slate-300"><span class="text-orange-500">✓</span> Hour-by-hour updates</li>
+        </ul>
+      </div>
+
+      <div class="card-hover bg-slate-900 border border-white/10 rounded-3xl p-7 space-y-4">
+        <div class="w-14 h-14 bg-orange-500/10 rounded-2xl flex items-center justify-center text-3xl">🏗️</div>
+        <h3 class="text-xl font-black text-white">Flatbed & Heavy Haul</h3>
+        <p class="text-slate-400 text-sm leading-relaxed">Oversized loads, construction equipment, steel, lumber — if it's big, awkward or heavy, our flatbed team has handled it before.</p>
+        <ul class="space-y-2">
+          <li class="flex items-center gap-2 text-sm text-slate-300"><span class="text-orange-500">✓</span> Up to 80,000 lbs</li>
+          <li class="flex items-center gap-2 text-sm text-slate-300"><span class="text-orange-500">✓</span> Permit handling included</li>
+          <li class="flex items-center gap-2 text-sm text-slate-300"><span class="text-orange-500">✓</span> Escort service available</li>
+        </ul>
+      </div>
+
+      <div class="card-hover bg-slate-900 border border-white/10 rounded-3xl p-7 space-y-4">
+        <div class="w-14 h-14 bg-orange-500/10 rounded-2xl flex items-center justify-center text-3xl">🏭</div>
+        <h3 class="text-xl font-black text-white">Warehousing & Storage</h3>
+        <p class="text-slate-400 text-sm leading-relaxed">Short or long-term storage in our secure, climate-controlled facilities. Cross-docking, inventory management and last-mile delivery included.</p>
+        <ul class="space-y-2">
+          <li class="flex items-center gap-2 text-sm text-slate-300"><span class="text-orange-500">✓</span> 120,000 sq ft capacity</li>
+          <li class="flex items-center gap-2 text-sm text-slate-300"><span class="text-orange-500">✓</span> 24/7 CCTV security</li>
+          <li class="flex items-center gap-2 text-sm text-slate-300"><span class="text-orange-500">✓</span> Inventory management system</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── WHY US ──────────────────────────────── -->
+<section id="why" class="py-24 bg-slate-900/50">
+  <div class="max-w-6xl mx-auto px-6 space-y-14">
+    <div class="text-center space-y-3">
+      <div class="text-orange-500 text-sm font-bold uppercase tracking-widest">Why Trucker & Sons</div>
+      <h2 class="text-4xl md:text-5xl font-black text-white">We're Not Just a Carrier.<br>We're Your Partner.</h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-6">
+
+      <div class="flex gap-5 p-6 bg-slate-900 border border-white/10 rounded-3xl">
+        <div class="text-4xl shrink-0">📍</div>
+        <div>
+          <h4 class="text-lg font-black text-white mb-2">Real-Time GPS Tracking</h4>
+          <p class="text-slate-400 text-sm leading-relaxed">Know where your freight is at every moment. Our customer portal gives you live location, ETA updates and delivery confirmations — no calling required.</p>
+        </div>
+      </div>
+
+      <div class="flex gap-5 p-6 bg-slate-900 border border-white/10 rounded-3xl">
+        <div class="text-4xl shrink-0">🤝</div>
+        <div>
+          <h4 class="text-lg font-black text-white mb-2">Dedicated Account Manager</h4>
+          <p class="text-slate-400 text-sm leading-relaxed">You get one person who knows your business, your lanes and your requirements. No call centres, no ticket systems — just a direct line to someone who cares.</p>
+        </div>
+      </div>
+
+      <div class="flex gap-5 p-6 bg-slate-900 border border-white/10 rounded-3xl">
+        <div class="text-4xl shrink-0">🛡️</div>
+        <div>
+          <h4 class="text-lg font-black text-white mb-2">$2M Cargo Insurance</h4>
+          <p class="text-slate-400 text-sm leading-relaxed">Every load is fully insured. We carry $2M in cargo coverage so your shipment is protected from the moment we pick it up to the moment it's delivered.</p>
+        </div>
+      </div>
+
+      <div class="flex gap-5 p-6 bg-slate-900 border border-white/10 rounded-3xl">
+        <div class="text-4xl shrink-0">🕐</div>
+        <div>
+          <h4 class="text-lg font-black text-white mb-2">24/7 Dispatch — Always On</h4>
+          <p class="text-slate-400 text-sm leading-relaxed">Freight doesn't stop at 5pm and neither do we. Our dispatch team is available around the clock for urgent loads, route changes and emergency situations.</p>
+        </div>
+      </div>
+
+      <div class="flex gap-5 p-6 bg-slate-900 border border-white/10 rounded-3xl">
+        <div class="text-4xl shrink-0">🌱</div>
+        <div>
+          <h4 class="text-lg font-black text-white mb-2">Fuel-Efficient Modern Fleet</h4>
+          <p class="text-slate-400 text-sm leading-relaxed">Our fleet runs on Euro 6 / EPA 2021 compliant engines. Lower emissions, better fuel economy — and we pass the savings on to you in competitive rates.</p>
+        </div>
+      </div>
+
+      <div class="flex gap-5 p-6 bg-slate-900 border border-white/10 rounded-3xl">
+        <div class="text-4xl shrink-0">📋</div>
+        <div>
+          <h4 class="text-lg font-black text-white mb-2">Transparent, Flat-Rate Pricing</h4>
+          <p class="text-slate-400 text-sm leading-relaxed">No fuel surcharges that appear after the fact. No mystery fees. You get a clear quote upfront and that's the number on your invoice. Always.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── FLEET ──────────────────────────────── -->
+<section id="fleet" class="py-24 bg-slate-950">
+  <div class="max-w-6xl mx-auto px-6 space-y-14">
+    <div class="text-center space-y-3">
+      <div class="text-orange-500 text-sm font-bold uppercase tracking-widest">Our Equipment</div>
+      <h2 class="text-4xl md:text-5xl font-black text-white">Built for the Long Haul.</h2>
+      <p class="text-slate-400 max-w-xl mx-auto">A fleet of 120+ late-model vehicles, maintained to the highest standard. If it's on the road, it's ready.</p>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-5">
+      <div class="bg-slate-900 border border-white/10 rounded-3xl p-5 text-center space-y-3">
+        <div class="text-4xl">🚛</div>
+        <div class="text-2xl font-black text-orange-400">48</div>
+        <div class="text-sm font-bold text-white">Dry Van Trailers</div>
+        <div class="text-xs text-slate-500">53ft · Up to 48,000 lbs</div>
+      </div>
+      <div class="bg-slate-900 border border-white/10 rounded-3xl p-5 text-center space-y-3">
+        <div class="text-4xl">❄️</div>
+        <div class="text-2xl font-black text-orange-400">22</div>
+        <div class="text-sm font-bold text-white">Reefer Units</div>
+        <div class="text-xs text-slate-500">Multi-temp · Carrier Transicold</div>
+      </div>
+      <div class="bg-slate-900 border border-white/10 rounded-3xl p-5 text-center space-y-3">
+        <div class="text-4xl">🏗️</div>
+        <div class="text-2xl font-black text-orange-400">18</div>
+        <div class="text-sm font-bold text-white">Flatbed Trailers</div>
+        <div class="text-xs text-slate-500">48ft & 53ft · Step deck avail.</div>
+      </div>
+      <div class="bg-slate-900 border border-white/10 rounded-3xl p-5 text-center space-y-3">
+        <div class="text-4xl">🚐</div>
+        <div class="text-2xl font-black text-orange-400">34</div>
+        <div class="text-sm font-bold text-white">Sprinter Vans</div>
+        <div class="text-xs text-slate-500">Local & regional · Same day</div>
+      </div>
+    </div>
+
+    <div class="bg-gradient-to-r from-orange-950/40 to-slate-900 border border-orange-500/20 rounded-3xl p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <h3 class="text-2xl font-black text-white">Average Fleet Age: 2.8 Years</h3>
+        <p class="text-slate-400 mt-1">Every vehicle is GPS-tracked, ELD-compliant and inspected monthly. Zero tolerance for unsafe equipment on the road.</p>
+      </div>
+      <div class="flex gap-4 shrink-0">
+        <div class="text-center">
+          <div class="text-3xl font-black text-orange-400">120+</div>
+          <div class="text-xs text-slate-500 uppercase tracking-wider">Total Vehicles</div>
+        </div>
+        <div class="text-center">
+          <div class="text-3xl font-black text-orange-400">95%</div>
+          <div class="text-xs text-slate-500 uppercase tracking-wider">FMCSA Safety Score</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── COVERAGE ────────────────────────────── -->
+<section id="coverage" class="py-24 bg-slate-900/50">
+  <div class="max-w-6xl mx-auto px-6 space-y-14">
+    <div class="text-center space-y-3">
+      <div class="text-orange-500 text-sm font-bold uppercase tracking-widest">Where We Operate</div>
+      <h2 class="text-4xl md:text-5xl font-black text-white">Coast to Coast Coverage.</h2>
+      <p class="text-slate-400 max-w-xl mx-auto">Primary operations across 48 states with established lanes in every major freight corridor in North America.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-slate-900 border border-orange-500/30 rounded-3xl p-6 space-y-3">
+        <div class="text-3xl">🗺️</div>
+        <h4 class="text-lg font-black text-white">Primary Lanes</h4>
+        <ul class="space-y-2 text-sm text-slate-400">
+          <li class="flex items-center gap-2"><span class="text-orange-500 font-bold">→</span> Chicago – Los Angeles</li>
+          <li class="flex items-center gap-2"><span class="text-orange-500 font-bold">→</span> New York – Miami</li>
+          <li class="flex items-center gap-2"><span class="text-orange-500 font-bold">→</span> Dallas – Atlanta</li>
+          <li class="flex items-center gap-2"><span class="text-orange-500 font-bold">→</span> Seattle – Denver</li>
+          <li class="flex items-center gap-2"><span class="text-orange-500 font-bold">→</span> Houston – Memphis</li>
+        </ul>
+      </div>
+      <div class="bg-slate-900 border border-white/10 rounded-3xl p-6 space-y-3">
+        <div class="text-3xl">🏢</div>
+        <h4 class="text-lg font-black text-white">Terminal Locations</h4>
+        <ul class="space-y-2 text-sm text-slate-400">
+          <li class="flex items-center gap-2"><span class="text-orange-500 font-bold">📍</span> Chicago, IL — HQ</li>
+          <li class="flex items-center gap-2"><span class="text-orange-500 font-bold">📍</span> Dallas, TX</li>
+          <li class="flex items-center gap-2"><span class="text-orange-500 font-bold">📍</span> Atlanta, GA</li>
+          <li class="flex items-center gap-2"><span class="text-orange-500 font-bold">📍</span> Los Angeles, CA</li>
+          <li class="flex items-center gap-2"><span class="text-orange-500 font-bold">📍</span> Edison, NJ</li>
+        </ul>
+      </div>
+      <div class="bg-slate-900 border border-white/10 rounded-3xl p-6 space-y-3">
+        <div class="text-3xl">🌎</div>
+        <h4 class="text-lg font-black text-white">Cross-Border</h4>
+        <ul class="space-y-2 text-sm text-slate-400">
+          <li class="flex items-center gap-2"><span class="text-orange-500 font-bold">✓</span> Canada (all provinces)</li>
+          <li class="flex items-center gap-2"><span class="text-orange-500 font-bold">✓</span> Mexico (border crossing)</li>
+          <li class="flex items-center gap-2"><span class="text-orange-500 font-bold">✓</span> Customs brokerage</li>
+          <li class="flex items-center gap-2"><span class="text-orange-500 font-bold">✓</span> C-TPAT certified</li>
+          <li class="flex items-center gap-2"><span class="text-orange-500 font-bold">✓</span> Bonded carrier status</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS ────────────────────────── -->
+<section class="py-24 bg-slate-950">
+  <div class="max-w-6xl mx-auto px-6 space-y-14">
+    <div class="text-center space-y-3">
+      <div class="text-orange-500 text-sm font-bold uppercase tracking-widest">Client Feedback</div>
+      <h2 class="text-4xl font-black text-white">They Trust Us With Their Freight.</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+
+      <div class="bg-slate-900 border border-white/10 rounded-3xl p-6 space-y-4">
+        <div class="flex gap-1 text-orange-400">★★★★★</div>
+        <p class="text-slate-300 text-sm leading-relaxed italic">"We've used Trucker & Sons for our weekly Chicago–LA lane for 6 years. Not a single late delivery in the last 18 months. These guys are as reliable as it gets."</p>
+        <div class="flex items-center gap-3 pt-2">
+          <div class="w-10 h-10 bg-orange-500/20 rounded-full flex items-center justify-center text-sm font-black text-orange-400">MR</div>
+          <div>
+            <div class="text-sm font-bold text-white">Mike Rossetti</div>
+            <div class="text-xs text-slate-500">VP Logistics · Apex Manufacturing</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-slate-900 border border-white/10 rounded-3xl p-6 space-y-4">
+        <div class="flex gap-1 text-orange-400">★★★★★</div>
+        <p class="text-slate-300 text-sm leading-relaxed italic">"The reefer service is outstanding. Temperature logs are always accurate and the drivers actually call ahead. We ship 3x per week and have zero complaints."</p>
+        <div class="flex items-center gap-3 pt-2">
+          <div class="w-10 h-10 bg-orange-500/20 rounded-full flex items-center justify-center text-sm font-black text-orange-400">SL</div>
+          <div>
+            <div class="text-sm font-bold text-white">Sarah Liu</div>
+            <div class="text-xs text-slate-500">Operations Director · FreshFields Produce</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-slate-900 border border-white/10 rounded-3xl p-6 space-y-4">
+        <div class="flex gap-1 text-orange-400">★★★★★</div>
+        <p class="text-slate-300 text-sm leading-relaxed italic">"Needed an emergency flatbed on a Sunday afternoon for a construction site in Texas. They had a driver there in 4 hours. I don't call anyone else for heavy haul."</p>
+        <div class="flex items-center gap-3 pt-2">
+          <div class="w-10 h-10 bg-orange-500/20 rounded-full flex items-center justify-center text-sm font-black text-orange-400">DK</div>
+          <div>
+            <div class="text-sm font-bold text-white">Dan Kowalski</div>
+            <div class="text-xs text-slate-500">Project Manager · SteelBridge Contracting</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ─────────────────────────────── -->
+<section id="contact" class="py-24 bg-slate-900/50">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="grid md:grid-cols-2 gap-12 items-start">
+
+      <div class="space-y-8">
+        <div class="space-y-3">
+          <div class="text-orange-500 text-sm font-bold uppercase tracking-widest">Get in Touch</div>
+          <h2 class="text-4xl font-black text-white">Get a Free Quote<br>in Under 2 Hours.</h2>
+          <p class="text-slate-400 leading-relaxed">Tell us what you're shipping and where. We'll get back to you with a clear, flat-rate quote — no commitment required.</p>
+        </div>
+        <div class="space-y-4">
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 bg-orange-500/10 rounded-2xl flex items-center justify-center text-xl shrink-0">📞</div>
+            <div>
+              <div class="text-sm text-slate-500">Call us 24/7</div>
+              <div class="text-lg font-black text-white">1-800-TRUCKER</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 bg-orange-500/10 rounded-2xl flex items-center justify-center text-xl shrink-0">✉️</div>
+            <div>
+              <div class="text-sm text-slate-500">Email us</div>
+              <div class="text-lg font-black text-white">dispatch@truckerandsons.com</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 bg-orange-500/10 rounded-2xl flex items-center justify-center text-xl shrink-0">📍</div>
+            <div>
+              <div class="text-sm text-slate-500">Headquarters</div>
+              <div class="text-lg font-black text-white">4820 Industrial Drive, Chicago, IL</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quote form -->
+      <div class="bg-slate-900 border border-white/10 rounded-3xl p-8 space-y-5">
+        <h3 class="text-xl font-black text-white">Request a Quote</h3>
+        <div class="grid grid-cols-2 gap-4">
+          <div class="space-y-1.5">
+            <label class="text-xs font-semibold text-slate-400 uppercase tracking-wider">First Name</label>
+            <input type="text" placeholder="John" class="w-full p-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-slate-600 focus:ring-2 focus:ring-orange-500 focus:outline-none text-sm">
+          </div>
+          <div class="space-y-1.5">
+            <label class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Last Name</label>
+            <input type="text" placeholder="Smith" class="w-full p-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-slate-600 focus:ring-2 focus:ring-orange-500 focus:outline-none text-sm">
+          </div>
+        </div>
+        <div class="space-y-1.5">
+          <label class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Company</label>
+          <input type="text" placeholder="Your company name" class="w-full p-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-slate-600 focus:ring-2 focus:ring-orange-500 focus:outline-none text-sm">
+        </div>
+        <div class="space-y-1.5">
+          <label class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Email</label>
+          <input type="email" placeholder="john@company.com" class="w-full p-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-slate-600 focus:ring-2 focus:ring-orange-500 focus:outline-none text-sm">
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+          <div class="space-y-1.5">
+            <label class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Origin</label>
+            <input type="text" placeholder="City, State" class="w-full p-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-slate-600 focus:ring-2 focus:ring-orange-500 focus:outline-none text-sm">
+          </div>
+          <div class="space-y-1.5">
+            <label class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Destination</label>
+            <input type="text" placeholder="City, State" class="w-full p-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-slate-600 focus:ring-2 focus:ring-orange-500 focus:outline-none text-sm">
+          </div>
+        </div>
+        <div class="space-y-1.5">
+          <label class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Service Type</label>
+          <select class="w-full p-3 bg-white/5 border border-white/10 rounded-xl text-slate-300 focus:ring-2 focus:ring-orange-500 focus:outline-none text-sm">
+            <option value="" class="bg-slate-900">Select a service...</option>
+            <option value="ftl" class="bg-slate-900">Full Truckload (FTL)</option>
+            <option value="ltl" class="bg-slate-900">Less Than Load (LTL)</option>
+            <option value="reefer" class="bg-slate-900">Refrigerated Freight</option>
+            <option value="expedited" class="bg-slate-900">Expedited Freight</option>
+            <option value="flatbed" class="bg-slate-900">Flatbed & Heavy Haul</option>
+            <option value="warehouse" class="bg-slate-900">Warehousing & Storage</option>
+          </select>
+        </div>
+        <div class="space-y-1.5">
+          <label class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Additional Details</label>
+          <textarea rows="3" placeholder="Weight, dimensions, special requirements..." class="w-full p-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-slate-600 focus:ring-2 focus:ring-orange-500 focus:outline-none text-sm resize-none"></textarea>
+        </div>
+        <button id="submitBtn"
+          class="w-full py-4 bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 rounded-2xl font-black text-white text-lg shadow-xl shadow-orange-500/20 transition-all active:scale-95">
+          🚛 Get My Free Quote
+        </button>
+        <p class="text-center text-xs text-slate-600">We respond within 2 hours. No spam, no commitment.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ──────────────────────────────── -->
+<footer class="bg-slate-950 border-t border-white/5 py-12">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="grid md:grid-cols-4 gap-8 mb-10">
+      <div class="space-y-4">
+        <div class="flex items-center gap-3">
+          <span class="text-2xl">🚛</span>
+          <div>
+            <div class="text-lg font-black text-white leading-none">TRUCKER <span class="text-orange-500">&</span> SONS</div>
+            <div class="text-xs text-slate-600 leading-none tracking-widest uppercase">Est. 1987</div>
+          </div>
+        </div>
+        <p class="text-xs text-slate-500 leading-relaxed">Three generations of reliable freight. Family owned, professionally operated.</p>
+      </div>
+      <div>
+        <div class="text-sm font-bold text-white mb-4">Services</div>
+        <ul class="space-y-2 text-sm text-slate-500">
+          <li><a href="#services" class="hover:text-orange-400 transition-colors">Full Truckload</a></li>
+          <li><a href="#services" class="hover:text-orange-400 transition-colors">LTL Freight</a></li>
+          <li><a href="#services" class="hover:text-orange-400 transition-colors">Refrigerated</a></li>
+          <li><a href="#services" class="hover:text-orange-400 transition-colors">Expedited</a></li>
+          <li><a href="#services" class="hover:text-orange-400 transition-colors">Flatbed</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="text-sm font-bold text-white mb-4">Company</div>
+        <ul class="space-y-2 text-sm text-slate-500">
+          <li><a href="#why"      class="hover:text-orange-400 transition-colors">Why Us</a></li>
+          <li><a href="#fleet"    class="hover:text-orange-400 transition-colors">Our Fleet</a></li>
+          <li><a href="#coverage" class="hover:text-orange-400 transition-colors">Coverage</a></li>
+          <li><a href="#contact"  class="hover:text-orange-400 transition-colors">Careers</a></li>
+          <li><a href="#contact"  class="hover:text-orange-400 transition-colors">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="text-sm font-bold text-white mb-4">Certifications</div>
+        <ul class="space-y-2 text-sm text-slate-500">
+          <li>✓ FMCSA Licensed</li>
+          <li>✓ C-TPAT Certified</li>
+          <li>✓ ISO 9001:2015</li>
+          <li>✓ SmartWay Partner</li>
+          <li>✓ FDA Registered</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/5 pt-6 flex flex-col md:flex-row items-center justify-between gap-3">
+      <div class="text-xs text-slate-600">© 2026 Trucker & Sons Freight LLC. All rights reserved.</div>
+      <div class="text-xs text-slate-600">DOT# 1234567 · MC# 987654 · SCAC: TKRS</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('DOMContentLoaded', function() {
+  document.getElementById('submitBtn').addEventListener('click', function() {
+    this.textContent = '✅ Quote Request Sent!';
+    this.className = 'w-full py-4 bg-emerald-600 rounded-2xl font-black text-white text-lg transition-all cursor-default';
+    setTimeout(function() {
+      var btn = document.getElementById('submitBtn');
+      btn.textContent = '🚛 Get My Free Quote';
+      btn.className = 'w-full py-4 bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 rounded-2xl font-black text-white text-lg shadow-xl shadow-orange-500/20 transition-all active:scale-95';
+    }, 3000);
+  });
+});
+</script>
+</body>
+</html>
